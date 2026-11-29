@@ -384,10 +384,10 @@
       "interstitial": {
         "enabled": true,
         "network": "levelplay",
-        "fallback_network": "admob",
+        "fallback_network": "meta",
         "first_click": true,
         "first_click_only": false,
-        "show_every_clicks": 5,
+        "show_every_clicks": 3,
         "min_seconds_between_ads": 30,
         "show_on_clicks": [
           "match_click",
@@ -399,7 +399,7 @@
       },
       "native": {
         "enabled": true,
-        "network": "admob",
+        "network": "meta",
         "fallback_network": "admob",
         "player_preview": {
           "enabled": true,
@@ -415,13 +415,13 @@
         },
         "exit_dialog": {
           "enabled": true,
-          "network": "admob",
+          "network": "meta",
           "fallback_network": "admob"
         }
       },
       "app_open": {
         "enabled": true,
-        "network": "admob",
+        "network": "meta",
         "show_on_app_start": false,
         "min_seconds_between_ads": 300
       }
