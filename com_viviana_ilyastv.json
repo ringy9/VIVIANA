@@ -261,12 +261,12 @@
     "fallback_network": "levelplay",
     "admob": {
       "enabled": true,
-      "app_id": "ca-app-pub-8787914644651926~3583501144",
-      "banner_id": "ca-app-pub-8787914644651926/8003533549",
-      "interstitial_id": "ca-app-pub-8787914644651926/3969075291",
-      "native_id": "ca-app-pub-8787914644651926/5609460027",
-      "app_open_id": "ca-app-pub-8787914644651926/6227151514",
-      "rewarded_id": "ca-app-pub-8787914644651926/1067579787"
+      "app_id": "ca-app-pub-9297113109682195~6230262776",
+      "banner_id": "ca-app-pub-9297113109682195/7295932436",
+      "interstitial_id": "ca-app-pub-9297113109682195/9572787583",
+      "native_id": "ca-app-pub-9297113109682195/2149628525",
+      "app_open_id": "ca-app-pub-9297113109682195/3356687426",
+      "rewarded_id": "ca-app-pub-9297113109682195/6314023251"
     },
     "max": {
       "enabled": false,
@@ -359,8 +359,8 @@
     "placements": {
       "banner": {
         "enabled": true,
-        "network": "levelplay",
-        "fallback_network": "admob",
+        "network": "admob",
+        "fallback_network": "levelplay",
         "show_on": [
           "matches",
           "leagues",
@@ -384,8 +384,8 @@
       },
       "interstitial": {
         "enabled": true,
-        "network": "levelplay",
-        "fallback_network": "admob",
+        "network": "admob",
+        "fallback_network": "levelplay",
         "first_click": true,
         "first_click_only": false,
         "show_every_clicks": 5,
