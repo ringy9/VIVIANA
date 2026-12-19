@@ -267,7 +267,7 @@
     "match_label": "القادسية ضد الأهلي السعودي",
     "thumbnail": "https://github.com/ringy9/pic/blob/main/football-thumbnail1.png?raw=true",
     "servers": [
-      { "name": "السيرفر 1", "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein1.m3u8", "type": "m3u8" },
+      { "name": "السيرفر 1", "url": "https://a14.kora-plus.li/live/thman3.m3u8?token=pnXdw1rL8Np9vwtRQfJeAsj2s2M&exp=1797701250", "type": "m3u8" },
       { "name": "السيرفر 2", "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein1.m3u8", "type": "m3u8" },
       { "name": "السيرفر 3", "url": "https://a13.kora-plus.li/live/b4.m3u8?token=9dBTNaRppDEHI8YQssewT7irWGo&exp=1797095681", "type": "m3u8" }
     ]
