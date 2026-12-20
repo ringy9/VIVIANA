@@ -204,7 +204,7 @@
     "match_label": "أرسنال ضد مانشستر يونايتد",
     "thumbnail": "https://github.com/ringy9/pic/blob/main/football-thumbnail1.png?raw=true",
     "servers": [
-      { "name": "السيرفر 1", "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein1.m3u8", "type": "m3u8" },
+      { "name": "السيرفر 1", "url": "https://a12.kora-plus.li/live/b1.m3u8?token=eVMpNcrOO1MQ6SPYeA8q3NLI6zE&exp=1797785188", "type": "m3u8" },
       { "name": "السيرفر 2", "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein1.m3u8", "type": "m3u8" },
       { "name": "السيرفر 3", "url": "", "type": "m3u8" }
     ]
@@ -226,7 +226,7 @@
     "match_label": "الأهلي المصري ضد الرجاء الرياضي",
     "thumbnail": "https://github.com/ringy9/pic/blob/main/football-thumbnail1.png?raw=true",
     "servers": [
-      { "name": "السيرفر 1", "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein2.m3u8", "type": "m3u8" },
+      { "name": "السيرفر 1", "url": "https://a16.kora-plus.li/live/b2.m3u8?token=jxsAzScOrCESdsujzDZ7sp8lMpQ&exp=1797785088", "type": "m3u8" },
       { "name": "السيرفر 2", "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein2.m3u8", "type": "m3u8" },
       { "name": "السيرفر 3", "url": "", "type": "m3u8" }
     ]
@@ -237,7 +237,7 @@
     "match_label": "النصر السعودي ضد الخلود",
     "thumbnail": "https://github.com/ringy9/pic/blob/main/football-thumbnail1.png?raw=true",
     "servers": [
-      { "name": "السيرفر 1", "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein1.m3u8", "type": "m3u8" },
+      { "name": "السيرفر 1", "url": "https://kwtspta.cdn.mangomolo.com/sp/smil:sp.stream.smil/chunklist_b3500000_t64MTA4MHA=.m3u8", "type": "m3u8" },
       { "name": "السيرفر 2", "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein1.m3u8", "type": "m3u8" },
       { "name": "السيرفر 3", "url": "", "type": "m3u8" }
     ]
