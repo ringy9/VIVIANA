@@ -199,7 +199,49 @@
         }
       ]
     },
+      {
+    "fixture_id": 1557517,
+    "match_label": "أرسنال ضد مانشستر يونايتد",
+    "thumbnail": "https://github.com/ringy9/pic/blob/main/football-thumbnail1.png?raw=true",
+    "servers": [
+      { "name": "السيرفر 1", "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein1.m3u8", "type": "m3u8" },
+      { "name": "السيرفر 2", "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein1.m3u8", "type": "m3u8" },
+      { "name": "السيرفر 3", "url": "", "type": "m3u8" }
+    ]
+  },
 
+  {
+    "fixture_id": 1570497,
+    "match_label": "ديبورتيفو لاكورونيا ضد ريال مدريد",
+    "thumbnail": "https://github.com/ringy9/pic/blob/main/football-thumbnail1.png?raw=true",
+    "servers": [
+      { "name": "السيرفر 1", "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein1.m3u8", "type": "m3u8" },
+      { "name": "السيرفر 2", "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein1.m3u8", "type": "m3u8" },
+      { "name": "السيرفر 3", "url": "", "type": "m3u8" }
+    ]
+  },
+
+  {
+    "fixture_id": 1647733,
+    "match_label": "الأهلي المصري ضد الرجاء الرياضي",
+    "thumbnail": "https://github.com/ringy9/pic/blob/main/football-thumbnail1.png?raw=true",
+    "servers": [
+      { "name": "السيرفر 1", "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein2.m3u8", "type": "m3u8" },
+      { "name": "السيرفر 2", "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein2.m3u8", "type": "m3u8" },
+      { "name": "السيرفر 3", "url": "", "type": "m3u8" }
+    ]
+  },
+
+  {
+    "fixture_id": 1658605,
+    "match_label": "النصر السعودي ضد الخلود",
+    "thumbnail": "https://github.com/ringy9/pic/blob/main/football-thumbnail1.png?raw=true",
+    "servers": [
+      { "name": "السيرفر 1", "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein1.m3u8", "type": "m3u8" },
+      { "name": "السيرفر 2", "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein1.m3u8", "type": "m3u8" },
+      { "name": "السيرفر 3", "url": "", "type": "m3u8" }
+    ]
+  },
     {
       "fixture_id": 1557473,
       "match_label": "ليفربول ضد مانشستر يونايتد",
