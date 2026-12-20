@@ -228,7 +228,7 @@
     "servers": [
       { "name": "السيرفر 1", "url": "https://a16.kora-plus.li/live/b2.m3u8?token=jxsAzScOrCESdsujzDZ7sp8lMpQ&exp=1797785088", "type": "m3u8" },
       { "name": "السيرفر 2", "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein2.m3u8", "type": "m3u8" },
-      { "name": "السيرفر 3", "url": "", "type": "m3u8" }
+      { "name": "السيرفر 3", "url": "https://www.youtube.com/watch?v=aFI5-XVgGA8", "type": "m3u8" }
     ]
   },
 
